@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "WGDzJkdNKzw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SNAKE19\\RiderProjects\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SNAKE19\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.5\\microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "C:\\Users\\SNAKE19\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\SNAKE19\\.nuget\\packages\\scalar.aspnetcore\\2.13.22\\scalar.aspnetcore.2.13.22.nupkg.sha512"
+  ],
+  "logs": []
+}
